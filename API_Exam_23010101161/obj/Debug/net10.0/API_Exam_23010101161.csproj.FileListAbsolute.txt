@@ -10,7 +10,6 @@ D:\Backend_Exam_Collage\API_Exam_23010101161\bin\Debug\net10.0\Azure.Core.dll
 D:\Backend_Exam_Collage\API_Exam_23010101161\bin\Debug\net10.0\Azure.Identity.dll
 D:\Backend_Exam_Collage\API_Exam_23010101161\bin\Debug\net10.0\Humanizer.dll
 D:\Backend_Exam_Collage\API_Exam_23010101161\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
-D:\Backend_Exam_Collage\API_Exam_23010101161\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
 D:\Backend_Exam_Collage\API_Exam_23010101161\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
 D:\Backend_Exam_Collage\API_Exam_23010101161\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
 D:\Backend_Exam_Collage\API_Exam_23010101161\bin\Debug\net10.0\Microsoft.Build.Framework.dll
@@ -160,4 +159,6 @@ D:\Backend_Exam_Collage\API_Exam_23010101161\obj\Debug\net10.0\refint\API_Exam_2
 D:\Backend_Exam_Collage\API_Exam_23010101161\obj\Debug\net10.0\API_Exam_23010101161.pdb
 D:\Backend_Exam_Collage\API_Exam_23010101161\obj\Debug\net10.0\API_Exam_23010101161.genruntimeconfig.cache
 D:\Backend_Exam_Collage\API_Exam_23010101161\obj\Debug\net10.0\ref\API_Exam_23010101161.dll
+D:\Backend_Exam_Collage\API_Exam_23010101161\obj\Debug\net10.0\API_Exam_23010101161.sourcelink.json
 D:\Backend_Exam_Collage\API_Exam_23010101161\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+D:\Backend_Exam_Collage\API_Exam_23010101161\bin\Debug\net10.0\BCrypt.Net-Next.dll

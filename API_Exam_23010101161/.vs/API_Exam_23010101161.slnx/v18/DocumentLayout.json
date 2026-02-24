@@ -3,28 +3,28 @@
   "WorkspaceRootPath": "D:\\Backend_Exam_Collage\\API_Exam_23010101161\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{09D5E09D-A4B2-48BA-89B7-B83F75597D0B}|API_Exam_23010101161.csproj|d:\\backend_exam_collage\\api_exam_23010101161\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{09D5E09D-A4B2-48BA-89B7-B83F75597D0B}|API_Exam_23010101161.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D46B2609-8198-D19B-87C2-245F01EE04A4}|API_Exam_23010101161.csproj|d:\\backend_exam_collage\\api_exam_23010101161\\models\\userinsertrequestmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D46B2609-8198-D19B-87C2-245F01EE04A4}|API_Exam_23010101161.csproj|solutionrelative:models\\userinsertrequestmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{09D5E09D-A4B2-48BA-89B7-B83F75597D0B}|API_Exam_23010101161.csproj|d:\\backend_exam_collage\\api_exam_23010101161\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{09D5E09D-A4B2-48BA-89B7-B83F75597D0B}|API_Exam_23010101161.csproj|solutionrelative:controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D46B2609-8198-D19B-87C2-245F01EE04A4}|API_Exam_23010101161.csproj|d:\\backend_exam_collage\\api_exam_23010101161\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D46B2609-8198-D19B-87C2-245F01EE04A4}|API_Exam_23010101161.csproj|solutionrelative:controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{09D5E09D-A4B2-48BA-89B7-B83F75597D0B}|API_Exam_23010101161.csproj|d:\\backend_exam_collage\\api_exam_23010101161\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{09D5E09D-A4B2-48BA-89B7-B83F75597D0B}|API_Exam_23010101161.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D46B2609-8198-D19B-87C2-245F01EE04A4}|API_Exam_23010101161.csproj|d:\\backend_exam_collage\\api_exam_23010101161\\models\\ticketassignrequestmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D46B2609-8198-D19B-87C2-245F01EE04A4}|API_Exam_23010101161.csproj|solutionrelative:models\\ticketassignrequestmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{09D5E09D-A4B2-48BA-89B7-B83F75597D0B}|API_Exam_23010101161.csproj|d:\\backend_exam_collage\\api_exam_23010101161\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{09D5E09D-A4B2-48BA-89B7-B83F75597D0B}|API_Exam_23010101161.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{D46B2609-8198-D19B-87C2-245F01EE04A4}|API_Exam_23010101161.csproj|d:\\backend_exam_collage\\api_exam_23010101161\\models\\ticketcomment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D46B2609-8198-D19B-87C2-245F01EE04A4}|API_Exam_23010101161.csproj|solutionrelative:models\\ticketcomment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{09D5E09D-A4B2-48BA-89B7-B83F75597D0B}|API_Exam_23010101161.csproj|d:\\backend_exam_collage\\api_exam_23010101161\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{09D5E09D-A4B2-48BA-89B7-B83F75597D0B}|API_Exam_23010101161.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{D46B2609-8198-D19B-87C2-245F01EE04A4}|API_Exam_23010101161.csproj|d:\\backend_exam_collage\\api_exam_23010101161\\models\\loginrequestmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D46B2609-8198-D19B-87C2-245F01EE04A4}|API_Exam_23010101161.csproj|solutionrelative:models\\loginrequestmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{09D5E09D-A4B2-48BA-89B7-B83F75597D0B}|API_Exam_23010101161.csproj|d:\\backend_exam_collage\\api_exam_23010101161\\models\\backendexamcollagecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{09D5E09D-A4B2-48BA-89B7-B83F75597D0B}|API_Exam_23010101161.csproj|solutionrelative:models\\backendexamcollagecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D46B2609-8198-D19B-87C2-245F01EE04A4}|API_Exam_23010101161.csproj|d:\\backend_exam_collage\\api_exam_23010101161\\models\\backendexamcollagecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D46B2609-8198-D19B-87C2-245F01EE04A4}|API_Exam_23010101161.csproj|solutionrelative:models\\backendexamcollagecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -38,67 +38,67 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "launchSettings.json",
-              "DocumentMoniker": "D:\\Backend_Exam_Collage\\API_Exam_23010101161\\Properties\\launchSettings.json",
-              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
-              "ToolTip": "D:\\Backend_Exam_Collage\\API_Exam_23010101161\\Properties\\launchSettings.json",
-              "RelativeToolTip": "Properties\\launchSettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-02-24T03:36:08.729Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\Backend_Exam_Collage\\API_Exam_23010101161\\Program.cs",
-              "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "D:\\Backend_Exam_Collage\\API_Exam_23010101161\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAABoAAAAAAAAAAAAlwCYAAAAaAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-24T03:22:20.763Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 1,
               "Title": "UserController.cs",
               "DocumentMoniker": "D:\\Backend_Exam_Collage\\API_Exam_23010101161\\Controllers\\UserController.cs",
               "RelativeDocumentMoniker": "Controllers\\UserController.cs",
               "ToolTip": "D:\\Backend_Exam_Collage\\API_Exam_23010101161\\Controllers\\UserController.cs",
               "RelativeToolTip": "Controllers\\UserController.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAAfAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-24T03:19:13.963Z",
+              "WhenOpened": "2026-02-24T07:20:49.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserInsertRequestModel.cs",
+              "DocumentMoniker": "D:\\Backend_Exam_Collage\\API_Exam_23010101161\\Models\\UserInsertRequestModel.cs",
+              "RelativeDocumentMoniker": "Models\\UserInsertRequestModel.cs",
+              "ToolTip": "D:\\Backend_Exam_Collage\\API_Exam_23010101161\\Models\\UserInsertRequestModel.cs",
+              "RelativeToolTip": "Models\\UserInsertRequestModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T07:14:20.243Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "User.cs",
-              "DocumentMoniker": "D:\\Backend_Exam_Collage\\API_Exam_23010101161\\Models\\User.cs",
-              "RelativeDocumentMoniker": "Models\\User.cs",
-              "ToolTip": "D:\\Backend_Exam_Collage\\API_Exam_23010101161\\Models\\User.cs",
-              "RelativeToolTip": "Models\\User.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Title": "TicketAssignRequestModel.cs",
+              "DocumentMoniker": "D:\\Backend_Exam_Collage\\API_Exam_23010101161\\Models\\TicketAssignRequestModel.cs",
+              "RelativeDocumentMoniker": "Models\\TicketAssignRequestModel.cs",
+              "ToolTip": "D:\\Backend_Exam_Collage\\API_Exam_23010101161\\Models\\TicketAssignRequestModel.cs",
+              "RelativeToolTip": "Models\\TicketAssignRequestModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-24T03:15:37.42Z",
+              "WhenOpened": "2026-02-24T07:14:10.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TicketComment.cs",
+              "DocumentMoniker": "D:\\Backend_Exam_Collage\\API_Exam_23010101161\\Models\\TicketComment.cs",
+              "RelativeDocumentMoniker": "Models\\TicketComment.cs",
+              "ToolTip": "D:\\Backend_Exam_Collage\\API_Exam_23010101161\\Models\\TicketComment.cs",
+              "RelativeToolTip": "Models\\TicketComment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T07:14:09.41Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "D:\\Backend_Exam_Collage\\API_Exam_23010101161\\appsettings.json",
-              "RelativeDocumentMoniker": "appsettings.json",
-              "ToolTip": "D:\\Backend_Exam_Collage\\API_Exam_23010101161\\appsettings.json",
-              "RelativeToolTip": "appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAbAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-02-24T03:14:10.699Z",
+              "Title": "LoginRequestModel.cs",
+              "DocumentMoniker": "D:\\Backend_Exam_Collage\\API_Exam_23010101161\\Models\\LoginRequestModel.cs",
+              "RelativeDocumentMoniker": "Models\\LoginRequestModel.cs",
+              "ToolTip": "D:\\Backend_Exam_Collage\\API_Exam_23010101161\\Models\\LoginRequestModel.cs",
+              "RelativeToolTip": "Models\\LoginRequestModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T07:14:06.033Z",
               "EditorCaption": ""
             },
             {
@@ -109,9 +109,9 @@
               "RelativeDocumentMoniker": "Models\\BackendExamCollageContext.cs",
               "ToolTip": "D:\\Backend_Exam_Collage\\API_Exam_23010101161\\Models\\BackendExamCollageContext.cs",
               "RelativeToolTip": "Models\\BackendExamCollageContext.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABkAAAAkAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-24T03:13:52.936Z",
+              "WhenOpened": "2026-02-24T07:14:02.973Z",
               "EditorCaption": ""
             }
           ]

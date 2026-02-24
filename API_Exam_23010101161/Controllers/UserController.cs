@@ -1,4 +1,5 @@
 ﻿using API_Exam_23010101161.Models;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 
@@ -6,6 +7,7 @@ namespace API_Exam_23010101161.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
+    //[Authorize]
     public class UserController : Controller
     {
         private readonly BackendExamCollageContext context;
@@ -14,7 +16,9 @@ namespace API_Exam_23010101161.Controllers
             context = _context;
         }
 
+        #region GetAllUsers
         [HttpGet]
+        [Authorize(Roles = "MANAGER")]
         public async Task<IActionResult> GetAllUsers()
         {
             var users = await context.Users
@@ -36,9 +40,11 @@ namespace API_Exam_23010101161.Controllers
 
             return Ok(result);
         }
+        #endregion
 
+        #region AddUser
         [HttpPost]
-        [HttpPost]
+        //[Authorize(Roles = "MANAGER")]
         public async Task<IActionResult> AddUser([FromBody] UserInsertRequestModel request)
         {
             if (request == null) return BadRequest("Data is missing.");
@@ -55,7 +61,7 @@ namespace API_Exam_23010101161.Controllers
             {
                 Name = request.name,
                 Email = request.email,
-                Password = request.password,
+                Password = BCrypt.Net.BCrypt.HashPassword(request.password),
                 RoleId = roleData.Id,
                 CreatedAt = DateTime.Now
             };
@@ -76,5 +82,6 @@ namespace API_Exam_23010101161.Controllers
                 created_at = userData.CreatedAt
             });
         }
+        #endregion
     }
 }
