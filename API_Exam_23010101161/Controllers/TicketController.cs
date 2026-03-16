@@ -1,4 +1,4 @@
-﻿using API_Exam_23010101161.Models;
+using API_Exam_23010101161.Models;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
@@ -218,6 +218,30 @@ namespace API_Exam_23010101161.Controllers
             });
         }
         #endregion
+
+        [HttpPut("{id}")]
+        [Authorize(Roles = "USER,MANAGER")]
+        public async Task<IActionResult> UpdateTicket(int id, [FromBody] TicketInsertRequestModel request)
+        {
+            var ticket = await context.Tickets.FindAsync(id);
+            if (ticket == null) return NotFound("Ticket not found.");
+
+            var userIdText = User.FindFirstValue(ClaimTypes.NameIdentifier);
+            if (!int.TryParse(userIdText, out int userId)) return Unauthorized();
+
+            // Only allow the creator or a manager to update
+            if (ticket.CreatedBy != userId && !User.IsInRole("MANAGER"))
+            {
+                return Forbid("You can only update your own tickets.");
+            }
+
+            ticket.Title = request.Title;
+            ticket.Description = request.Description;
+            if (!string.IsNullOrEmpty(request.Priority)) ticket.Priority = request.Priority;
+
+            await context.SaveChangesAsync();
+            return Ok(ticket);
+        }
 
         #region AssignTicket
         [HttpPatch("{id}/assign")]

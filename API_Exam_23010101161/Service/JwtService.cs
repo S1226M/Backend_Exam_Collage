@@ -1,4 +1,4 @@
-﻿using API_Exam_23010101161.Models;
+using API_Exam_23010101161.Models;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
 using Microsoft.IdentityModel.Tokens;
@@ -20,7 +20,7 @@ namespace API_Exam_23010101161.Service
         }
 
         #region Authenticate and return the token
-        public async Task<string> Authenticate(LoginRequestModel request)
+        public async Task<LoginResponseModel> Authenticate(LoginRequestModel request)
         {
             if (string.IsNullOrWhiteSpace(request.Email) || string.IsNullOrWhiteSpace(request.Password))
             {
@@ -46,7 +46,7 @@ namespace API_Exam_23010101161.Service
                 new Claim(JwtRegisteredClaimNames.Email, user.Email),
                 new Claim(ClaimTypes.NameIdentifier, user.Id.ToString()),
                 new Claim(ClaimTypes.Name, user.Name),
-                new Claim(ClaimTypes.Role, user.Role.Name),
+                new Claim(ClaimTypes.Role, user.Role?.Name ?? "USER"),
 
                 }),
                 Expires = tokenExpireTimeStamp,
@@ -60,7 +60,17 @@ namespace API_Exam_23010101161.Service
             var securityToken = tokenHandler.CreateToken(tokenDescriptor);
             var accessToken = tokenHandler.WriteToken(securityToken);
             
-            return accessToken;
+            return new LoginResponseModel
+            {
+                Token = accessToken,
+                User = new UserInfo
+                {
+                    Id = user.Id,
+                    Name = user.Name,
+                    Email = user.Email,
+                    Role = user.Role?.Name ?? "USER"
+                }
+            };
         }
         #endregion
     }
